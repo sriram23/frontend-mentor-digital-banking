@@ -48,7 +48,8 @@ const Header = () => {
         setTabs(tabData)
     }
 
-    return <div>
+    return <div className="header-container">
+        {/* Middle section */}
         <div className="header-nav-links">
             {tabs.map(t => (
                 <div>
@@ -56,6 +57,10 @@ const Header = () => {
                     {t.active && <div className="header-nav-active-bar" />}
                 </div>
             ))}
+        </div>
+        {/* End section */}
+        <div>
+            <button className="header-cta-button">Request Invite</button>
         </div>
     </div>
 }
