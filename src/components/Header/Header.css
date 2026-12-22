@@ -1,0 +1,23 @@
+@import "../../variables.css";
+
+.header-nav-links {
+    display: flex;
+    justify-content: space-between;
+}
+
+.header-nav-item {
+    color: var(--gray-600);
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    cursor: pointer;
+}
+
+.header-active-nav-item {
+    color: black;
+}
+
+.header-nav-active-bar {
+    width: 100%;
+    height: 5px;
+    background: var(--primary-gradient);
+}
