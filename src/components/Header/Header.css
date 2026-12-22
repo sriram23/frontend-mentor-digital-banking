@@ -15,6 +15,12 @@
     max-width: var(--desktop);
 }
 
+/* Start Section */
+.header-logo-container {
+    margin: 1rem;
+    flex: 1;
+}
+
 /* Middle Section */
 .header-nav-links {
     flex: 1;
@@ -42,6 +48,12 @@
 }
 
 /* End Section */
+.header-cta-container {
+    flex: 1;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
 .header-cta-button {
     margin: 1rem;
     padding: .75rem;

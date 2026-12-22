@@ -1,4 +1,5 @@
 import { useState } from "react"
+import DIGITAL_BANK from "../../assets/logo-dark.svg"
 
 import "./Header.css"
 
@@ -50,6 +51,10 @@ const Header = () => {
 
     return <div className="header-container">
         <div className="header-inner-container">
+            {/* Start section */}
+            <div className="header-logo-container">
+                <img src={DIGITAL_BANK} alt="Digital Bank" />
+            </div>
             {/* Middle section */}
             <div className="header-nav-links">
                 {tabs.map(t => (
@@ -60,7 +65,7 @@ const Header = () => {
                 ))}
             </div>
             {/* End section */}
-            <div>
+            <div className="header-cta-container">
                 <button className="header-cta-button">Request Invite</button>
             </div>
         </div>
