@@ -1,4 +1,7 @@
 :root{
+  --desktop: 1440px;
+  --mobile: 375px;
+
   --primary-blue: hsl(233, 26%, 24%);
   --primary-green: hsl(136, 64%, 51%);
   --primary-cyan: hsl(192, 69%, 51%);

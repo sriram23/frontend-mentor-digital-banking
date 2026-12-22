@@ -49,18 +49,20 @@ const Header = () => {
     }
 
     return <div className="header-container">
-        {/* Middle section */}
-        <div className="header-nav-links">
-            {tabs.map(t => (
-                <div>
-                    <nav onClick={() => onTabClick(t)} className={`header-nav-item ${t.active? 'header-active-nav-item':''}`} key={t.id}>{t.name}</nav>
-                    {t.active && <div className="header-nav-active-bar" />}
-                </div>
-            ))}
-        </div>
-        {/* End section */}
-        <div>
-            <button className="header-cta-button">Request Invite</button>
+        <div className="header-inner-container">
+            {/* Middle section */}
+            <div className="header-nav-links">
+                {tabs.map(t => (
+                    <div>
+                        <nav onClick={() => onTabClick(t)} className={`header-nav-item ${t.active? 'header-active-nav-item':''}`} key={t.id}>{t.name}</nav>
+                        {t.active && <div className="header-nav-active-bar" />}
+                    </div>
+                ))}
+            </div>
+            {/* End section */}
+            <div>
+                <button className="header-cta-button">Request Invite</button>
+            </div>
         </div>
     </div>
 }
