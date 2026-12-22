@@ -1,0 +1,18 @@
+:root{
+  --primary-blue: hsl(233, 26%, 24%);
+  --primary-green: hsl(136, 64%, 51%);
+  --primary-cyan: hsl(192, 69%, 51%);
+
+  --gray-600: hsl(233, 8%, 62%);
+  --gray-100: hsl(220, 16%, 96%);
+  --gray-50: hsl(0, 0%, 98%);
+  --white: hsl(0, 100%, 100%);
+
+  --font-size: 18px;
+  --font-family: "Public Sans", sans-serif;
+
+  --font-weight-300: 300;
+  --font-weight-400: 400;
+  --font-weight-700: 700;
+
+}
