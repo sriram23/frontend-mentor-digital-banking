@@ -1,7 +1,12 @@
 :root{
+  --desktop: 1440px;
+  --mobile: 375px;
+
   --primary-blue: hsl(233, 26%, 24%);
   --primary-green: hsl(136, 64%, 51%);
   --primary-cyan: hsl(192, 69%, 51%);
+
+  --primary-gradient: linear-gradient(45deg, hsla(192, 69%, 51%, 1) 0%, hsla(136, 64%, 51%, 1) 100%, hsla(326, 52%, 44%, 1) 100%);
 
   --gray-600: hsl(233, 8%, 62%);
   --gray-100: hsl(220, 16%, 96%);
