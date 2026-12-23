@@ -3,6 +3,27 @@
 @import './variables.css';
 
 body {
+  padding: unset;
+  margin: unset;
   font-size: var(--font-size);
   font-family: var(--font-family);
+  width: 100vw !important;
+}
+
+.cta-button {
+    padding: .75rem;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    border: none;
+    background: var(--primary-gradient);
+    color: var(--white);
+    border-radius: 10rem;
+    font-weight: var(--font-weight-700);
+    cursor: pointer;
+    opacity: 1;
+    transition: opacity 0.2s ease-in-out;
+}
+
+.cta-button:hover {
+    opacity: 0.7;
 }

@@ -1,0 +1,54 @@
+@import "../../variables.css";
+@import "../../index.css";
+
+.hero-section {
+    height: calc(100vh - 6.25rem);
+    padding: 1rem;
+    padding-top:5rem;
+    padding-left: 4rem;
+    display: flex;
+    overflow-x: hidden;
+    overflow-y: visible;
+    max-width: var(--desktop);
+    margin: auto;
+}
+
+
+/* Left Section */
+.hero-left-section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    max-width: 35rem;
+}
+
+.hero-left-section-title {
+    font-size: 4rem;
+    font-weight: var(--font-weight-300);
+}
+
+.hero-left-section-content {
+    font-size: 1.4rem;
+    color: var(--gray-600);
+    line-height: 2rem;
+}
+
+/* Right Section */
+.hero-right-section {
+    flex: 1;
+    position: relative;
+}
+
+.hero-bg-img {
+    position: absolute;
+    right: -30rem;
+    top: -18rem;
+}
+
+.hero-mock-img {
+    position: absolute;
+    top: -10.5rem;
+    right: -9.5rem;
+}

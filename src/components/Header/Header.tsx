@@ -54,7 +54,7 @@ const Header = () => {
             </div>
             {/* End section */}
             <div className="header-cta-container">
-                <button className="header-cta-button">Request Invite</button>
+                <button className="cta-button">Request Invite</button>
             </div>
         </div>
     </div>

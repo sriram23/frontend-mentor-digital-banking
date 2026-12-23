@@ -1,4 +1,5 @@
 @import "../../variables.css";
+@import "../../index.css";
 
 .header-container {
     display: flex;
@@ -13,6 +14,7 @@
     justify-content: space-between;
     align-items: center;
     max-width: var(--desktop);
+    padding: 0 3rem;
 }
 
 /* Start Section */
@@ -60,22 +62,5 @@
     display: flex;
     justify-content: end;
     align-items: center;
-}
-.header-cta-button {
     margin: 1rem;
-    padding: .75rem;
-    padding-left: 1.5rem;
-    padding-right: 1.5rem;
-    border: none;
-    background: var(--primary-gradient);
-    color: var(--white);
-    border-radius: 10rem;
-    font-weight: var(--font-weight-700);
-    cursor: pointer;
-    opacity: 1;
-    transition: opacity 0.2s ease-in-out;
-}
-
-.header-cta-button:hover {
-    opacity: 0.7;
 }
