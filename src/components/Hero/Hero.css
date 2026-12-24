@@ -3,14 +3,14 @@
 
 .hero-section {
     height: calc(100vh - 6.25rem);
-    padding: 1rem;
-    padding-top:5rem;
-    padding-left: 4rem;
-    display: flex;
-    overflow-x: hidden;
-    overflow-y: visible;
+    padding: 5rem 1rem 1rem 4rem;
     max-width: var(--desktop);
+    display: flex;
     margin: auto;
+    overflow-x: clip;
+    overflow-y: visible;
+    position: relative;
+    max-height: 1080px; /* Setting this benchmark for Full HD monitors */
 }
 
 

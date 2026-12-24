@@ -7,7 +7,7 @@ body {
   margin: unset;
   font-size: var(--font-size);
   font-family: var(--font-family);
-  width: 100vw !important;
+  width: 100% !important;
 }
 
 .cta-button {
